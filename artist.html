@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Artists | Luck's Black Ink Tattoos</title>
+
+    <meta name="description" content="Meet Luck, the owner and lead artist at Luck's Black Ink Tattoos — specializing in blackwork, realism, and custom designs.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0b0b0c;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            padding: 15px 5%;
+            background: #111;
+            border-bottom: 1px solid #333;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .logo img {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+        }
+
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            list-style: none;
+        }
+
+        nav a {
+            color: #eee;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #c1351f;
+        }
+
+        /* PAGE HEADER */
+        .page-header {
+            text-align: center;
+            padding: 60px 20px 40px;
+            background:
+                linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)),
+                #171717;
+        }
+
+        .page-header h1 {
+            font-size: clamp(36px, 6vw, 56px);
+            color: #c1351f;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .page-header p {
+            max-width: 650px;
+            margin: 0 auto;
+            color: #ccc;
+            font-size: 18px;
+        }
+
+        /* ARTIST CONTENT */
+        .artist-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px 60px;
+        }
+
+        .artist-card {
+            background: #111;
+            border: 1px solid #333;
+            border-left: 4px solid #c1351f;
+            border-radius: 4px;
+            padding: 30px 25px;
+            margin-bottom: 30px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            align-items: center;
+        }
+
+        .artist-photo {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border: 1px solid #333;
+            border-radius: 4px;
+            background: #1a1a1a;
+            flex-shrink: 0;
+        }
+
+        .artist-info {
+            flex: 1;
+            min-width: 240px;
+        }
+
+        .artist-info h2 {
+            color: #c1351f;
+            font-size: 28px;
+            margin-bottom: 6px;
+            text-transform: uppercase;
+        }
+
+        .artist-info h3 {
+            color: #e2523a;
+            font-size: 16px;
+            font-weight: normal;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .artist-info p {
+            color: #ccc;
+            font-size: 16px;
+            margin-bottom: 12px;
+        }
+
+        .artist-info strong {
+            color: #fff;
+        }
+
+        .artist-stats {
+            list-style: none;
+            padding: 0;
+            margin: 15px 0 0;
+        }
+
+        .artist-stats li {
+            color: #ccc;
+            padding-left: 20px;
+            position: relative;
+            margin-bottom: 6px;
+            font-size: 15px;
+        }
+
+        .artist-stats li::before {
+            content: "•";
+            color: #c1351f;
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        /* CALL TO ACTION */
+        .artist-cta {
+            text-align: center;
+            padding: 20px 20px 60px;
+        }
+
+        .artist-cta a {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #c1351f;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .artist-cta a:hover {
+            background: #e2523a;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #000;
+            color: #999;
+            border-top: 1px solid #333;
+        }
+
+        @media (max-width: 850px) {
+            header {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            nav ul {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .artist-card {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .artist-stats li {
+                padding-left: 0;
+            }
+
+            .artist-stats li::before {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <a href="index.html" class="logo">
+            <img src="images/logo.jpg" alt="Luck's Black Ink Tattoos Logo">
+            <span>Luck's Black Ink Tattoos</span>
+        </a>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="artists.html" class="active">Artists</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- PAGE HEADER -->
+    <section class="page-header">
+        <h1>Our Artist</h1>
+        <p>Meet the hands behind the ink — Luck, owner and lead artist.</p>
+    </section>
+
+    <!-- ARTIST CONTENT -->
+    <main class="artist-content">
+
+        <article class="artist-card">
+
+            <img
+                src="images/luck.jpg"
+                alt="Luck — owner and lead artist"
+                class="artist-photo"
+                onerror="this.style.display='none'"
+            >
+
+            <div class="artist-info">
+                <h2>Luck</h2>
+                <h3>Owner &amp; Lead Artist</h3>
+
+                <p>
+                    Luck is the founder of Luck's Black Ink Tattoos, with over
+                    <strong>12 years</strong> of experience behind the machine.
+                    Known for bold blackwork, detailed realism, and custom designs
+                    built around each client's story.
+                </p>
+
+                <p>
+                    Every piece starts with a conversation — no copy‑and‑paste flash,
+                    no rushing the process. If you want ink that means something,
+                    Luck is the artist to see.
+                </p>
+
+                <ul class="artist-stats">
+                    <li><strong>Experience:</strong> 12+ years</li>
+                    <li><strong>Specialties:</strong> Blackwork, realism, custom designs</li>
+                    <li><strong>Portfolio:</strong> 1,200+ healed tattoos</li>
+                    <li><strong>Booking:</strong> Appointments preferred, walk‑ins welcome</li>
+                </ul>
+            </div>
+
+        </article>
+
+    </main>
+
+    <!-- CALL TO ACTION -->
+    <section class="artist-cta">
+        <p style="color:#ccc; margin-bottom:20px;">Ready to book with Luck?</p>
+        <a href="booking.html">Book an Appointment</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Luck's Black Ink Tattoos. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Booking | Luck's Black Ink Tattoos</title>
+
+    <meta name="description" content="Book your tattoo appointment at Luck's Black Ink Tattoos. Fill out the form or call +27 79 415 0306.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0b0b0c;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            padding: 15px 5%;
+            background: #111;
+            border-bottom: 1px solid #333;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .logo img {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+        }
+
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            list-style: none;
+        }
+
+        nav a {
+            color: #eee;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #c1351f;
+        }
+
+        /* PAGE HEADER */
+        .page-header {
+            text-align: center;
+            padding: 60px 20px 40px;
+            background:
+                linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)),
+                #171717;
+        }
+
+        .page-header h1 {
+            font-size: clamp(36px, 6vw, 56px);
+            color: #c1351f;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .page-header p {
+            max-width: 650px;
+            margin: 0 auto;
+            color: #ccc;
+            font-size: 18px;
+        }
+
+        /* BOOKING FORM */
+        .booking-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px 60px;
+        }
+
+        .booking-intro {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .booking-intro p {
+            color: #ccc;
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+
+        .booking-intro a {
+            color: #c1351f;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .booking-intro a:hover {
+            color: #e2523a;
+        }
+
+        form {
+            background: #111;
+            border: 1px solid #333;
+            border-radius: 6px;
+            padding: 30px 25px;
+        }
+
+        fieldset {
+            border: 1px solid #333;
+            border-radius: 4px;
+            padding: 20px;
+            margin-bottom: 25px;
+            background: #0d0d0d;
+        }
+
+        legend {
+            color: #c1351f;
+            font-weight: bold;
+            font-size: 16px;
+            padding: 0 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        label {
+            display: block;
+            color: #aaa;
+            font-size: 13px;
+            margin-bottom: 6px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px 14px;
+            background: #1a1a1a;
+            border: 1px solid #333;
+            border-radius: 4px;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            margin-bottom: 15px;
+            transition: border-color 0.3s;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #c1351f;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        input[type="checkbox"] {
+            width: auto;
+            margin-right: 8px;
+            vertical-align: middle;
+            accent-color: #c1351f;
+        }
+
+        .checkbox-label {
+            display: inline;
+            color: #ccc;
+            font-size: 14px;
+            text-transform: none;
+            letter-spacing: normal;
+        }
+
+        button {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            background: #c1351f;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background: #e2523a;
+        }
+
+        /* CONTACT NOTE */
+        .contact-note {
+            text-align: center;
+            margin-top: 25px;
+            color: #aaa;
+            font-size: 14px;
+        }
+
+        .contact-note a {
+            color: #c1351f;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact-note a:hover {
+            color: #e2523a;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #000;
+            color: #999;
+            border-top: 1px solid #333;
+        }
+
+        @media (max-width: 850px) {
+            header {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            nav ul {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 600px) {
+            form {
+                padding: 20px 15px;
+            }
+
+            fieldset {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <a href="index.html" class="logo">
+            <img src="images/logo.jpg" alt="Luck's Black Ink Tattoos Logo">
+            <span>Luck's Black Ink Tattoos</span>
+        </a>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="artists.html">Artists</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- PAGE HEADER -->
+    <section class="page-header">
+        <h1>Book an Appointment</h1>
+        <p>Fill out the form below and we'll get back to you within 48 hours.</p>
+    </section>
+
+    <!-- BOOKING CONTENT -->
+    <main class="booking-content">
+
+        <div class="booking-intro">
+            <p>Prefer to call or text? We're available at</p>
+            <p><a href="tel:+27794150306">+27 79 415 0306</a></p>
+        </div>
+
+        <form action="/book" method="post">
+
+            <fieldset>
+                <legend>Your Details</legend>
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" placeholder="+27 79 415 0306">
+            </fieldset>
+
+            <fieldset>
+                <legend>Tattoo Details</legend>
+
+                <label for="service">Service</label>
+                <select id="service" name="service" required>
+                    <option value="">— Please select —</option>
+                    <option value="custom">Custom Tattoo</option>
+                    <option value="fine-line">Fine Line</option>
+                    <option value="blackwork">Blackwork / Sleeve</option>
+                    <option value="traditional">Traditional / Flash</option>
+                    <option value="cover-up">Cover-Up</option>
+                    <option value="piercing">Piercing</option>
+                </select>
+
+                <label for="artist">Preferred Artist</label>
+                <select id="artist" name="artist">
+                    <option value="any">No preference</option>
+                    <option value="luck">Luck</option>
+                    <option value="mara">Mara</option>
+                    <option value="dev">Dev</option>
+                </select>
+
+                <label for="placement">Placement on Body</label>
+                <input type="text" id="placement" name="placement" placeholder="e.g. inner forearm">
+
+                <label for="size">Approximate Size</label>
+                <input type="text" id="size" name="size" placeholder="e.g. 4 inches">
+
+                <label for="date">Preferred Date</label>
+                <input type="date" id="date" name="date">
+
+                <label for="description">Describe Your Idea</label>
+                <textarea id="description" name="description" rows="5" placeholder="Tell us about your tattoo idea..."></textarea>
+
+                <label for="reference">Reference Image Link</label>
+                <input type="url" id="reference" name="reference" placeholder="https://">
+            </fieldset>
+
+            <div style="margin-bottom: 20px;">
+                <input type="checkbox" id="consent" name="consent" required>
+                <label for="consent" class="checkbox-label">I confirm I am 18 or older and have read the studio policies.</label>
+            </div>
+
+            <button type="submit">Request Appointment</button>
+
+        </form>
+
+        <p class="contact-note">
+            Questions? Call us at <a href="tel:+27794150306">+27 79 415 0306</a> or visit our <a href="contact.html">Contact page</a>.
+        </p>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Luck's Black Ink Tattoos. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Luck's Black Ink Tattoos</title>
+
+    <meta name="description" content="Contact Luck's Black Ink Tattoos. Call +27 79 415 0306, email hello@lucksblackink.com, or visit us in Riverside, CA. Studio hours and social links.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0b0b0c;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            padding: 15px 5%;
+            background: #111;
+            border-bottom: 1px solid #333;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .logo img {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+        }
+
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            list-style: none;
+        }
+
+        nav a {
+            color: #eee;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #c1351f;
+        }
+
+        /* PAGE HEADER */
+        .page-header {
+            text-align: center;
+            padding: 60px 20px 40px;
+            background:
+                linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)),
+                #171717;
+        }
+
+        .page-header h1 {
+            font-size: clamp(36px, 6vw, 56px);
+            color: #c1351f;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .page-header p {
+            max-width: 650px;
+            margin: 0 auto;
+            color: #ccc;
+            font-size: 18px;
+        }
+
+        /* CONTACT CONTENT */
+        .contact-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px 60px;
+        }
+
+        .contact-block {
+            background: #111;
+            border: 1px solid #333;
+            border-left: 4px solid #c1351f;
+            border-radius: 4px;
+            padding: 25px;
+            margin-bottom: 25px;
+        }
+
+        .contact-block h2 {
+            color: #c1351f;
+            font-size: 22px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .contact-block p,
+        .contact-block address {
+            color: #ccc;
+            font-size: 16px;
+            font-style: normal;
+            margin-bottom: 8px;
+        }
+
+        .contact-block a {
+            color: #c1351f;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact-block a:hover {
+            color: #e2523a;
+        }
+
+        .contact-block address strong {
+            color: #fff;
+            font-size: 18px;
+        }
+
+        /* HOURS TABLE */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        table th,
+        table td {
+            text-align: left;
+            padding: 10px 12px;
+            border-bottom: 1px solid #333;
+            font-size: 15px;
+        }
+
+        table th {
+            color: #aaa;
+            font-weight: normal;
+            width: 45%;
+        }
+
+        table td {
+            color: #ddd;
+        }
+
+        table tr:last-child th,
+        table tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* SOCIAL LINKS */
+        .social-list {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            padding: 0;
+            margin-top: 10px;
+        }
+
+        .social-list li {
+            margin: 0;
+        }
+
+        .social-list a {
+            display: inline-block;
+            padding: 8px 16px;
+            background: #1a1a1a;
+            border: 1px solid #333;
+            border-radius: 4px;
+            color: #eee;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .social-list a:hover {
+            background: #c1351f;
+            border-color: #c1351f;
+            color: #fff;
+        }
+
+        /* CTA */
+        .contact-cta {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .contact-cta a {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #c1351f;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .contact-cta a:hover {
+            background: #e2523a;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #000;
+            color: #999;
+            border-top: 1px solid #333;
+        }
+
+        @media (max-width: 850px) {
+            header {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            nav ul {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <a href="index.html" class="logo">
+            <img src="images/logo.jpg" alt="Luck's Black Ink Tattoos Logo">
+            <span>Luck's Black Ink Tattoos</span>
+        </a>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="artists.html">Artists</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- PAGE HEADER -->
+    <section class="page-header">
+        <h1>Contact Us</h1>
+        <p>We're located in Riverside, CA — call ahead or just walk in.</p>
+    </section>
+
+    <!-- CONTACT CONTENT -->
+    <main class="contact-content">
+
+        <!-- ADDRESS & PHONE -->
+        <div class="contact-block">
+            <h2>Visit or Call</h2>
+            <address>
+                <strong>Luck's Black Ink Tattoos</strong><br>
+                1420 Ember Street, Suite 3<br>
+                Riverside, CA 92501<br><br>
+                Phone: <a href="tel:+27794150306">+27 79 415 0306</a><br>
+                Email: <a href="mailto:hello@lucksblackink.com">hello@lucksblackink.com</a>
+            </address>
+        </div>
+
+        <!-- HOURS -->
+        <div class="contact-block">
+            <h2>Studio Hours</h2>
+            <table>
+                <tr><th>Monday</th><td>Closed</td></tr>
+                <tr><th>Tuesday – Thursday</th><td>12:00 PM – 8:00 PM</td></tr>
+                <tr><th>Friday – Saturday</th><td>12:00 PM – 10:00 PM</td></tr>
+                <tr><th>Sunday</th><td>12:00 PM – 6:00 PM</td></tr>
+            </table>
+        </div>
+
+        <!-- LOCATION -->
+        <div class="contact-block">
+            <h2>Find Us</h2>
+            <p>
+                <a href="https://maps.google.com/?q=1420+Ember+Street+Riverside+CA+92501" target="_blank" rel="noopener">
+                    Open in Google Maps →
+                </a>
+            </p>
+        </div>
+
+        <!-- SOCIAL -->
+        <div class="contact-block">
+            <h2>Follow Us</h2>
+            <ul class="social-list">
+                <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+                <li><a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a></li>
+                <li><a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a></li>
+            </ul>
+        </div>
+
+        <!-- CTA -->
+        <div class="contact-cta">
+            <p style="color:#ccc; margin-bottom:20px;">Ready to book your tattoo?</p>
+            <a href="booking.html">Book an Appointment</a>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Luck's Black Ink Tattoos. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

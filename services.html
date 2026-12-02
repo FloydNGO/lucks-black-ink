@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Services | Luck's Black Ink Tattoos</title>
+
+    <meta name="description" content="Tattoo services at Luck's Black Ink Tattoos: custom tattoos, fine line, blackwork, traditional, cover-ups, piercings, and more. Free consultation with every booking.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0b0b0c;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            padding: 15px 5%;
+            background: #111;
+            border-bottom: 1px solid #333;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .logo img {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+        }
+
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            list-style: none;
+        }
+
+        nav a {
+            color: #eee;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #c1351f;
+        }
+
+        /* PAGE HEADER (inner pages) */
+        .page-header {
+            text-align: center;
+            padding: 60px 20px 40px;
+            background:
+                linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)),
+                #171717;
+        }
+
+        .page-header h1 {
+            font-size: clamp(36px, 6vw, 56px);
+            color: #c1351f;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .page-header p {
+            max-width: 650px;
+            margin: 0 auto;
+            color: #ccc;
+            font-size: 18px;
+        }
+
+        /* SERVICES CONTENT */
+        .services-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px 60px;
+        }
+
+        .services-content h2 {
+            color: #c1351f;
+            font-size: 28px;
+            margin: 30px 0 15px;
+            text-transform: uppercase;
+        }
+
+        .services-content h3 {
+            color: #e2523a;
+            font-size: 20px;
+            margin: 25px 0 10px;
+        }
+
+        .services-content p,
+        .services-content li {
+            color: #ccc;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        .services-content ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .services-content li {
+            padding-left: 20px;
+            position: relative;
+            margin-bottom: 8px;
+        }
+
+        .services-content li::before {
+            content: "•";
+            color: #c1351f;
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        .services-content strong {
+            color: #fff;
+        }
+
+        /* CALL TO ACTION */
+        .services-cta {
+            text-align: center;
+            padding: 40px 20px 60px;
+        }
+
+        .services-cta a {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #c1351f;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .services-cta a:hover {
+            background: #e2523a;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #000;
+            color: #999;
+            border-top: 1px solid #333;
+        }
+
+        @media (max-width: 850px) {
+            header {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            nav ul {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <a href="index.html" class="logo">
+            <img src="images/logo.jpg" alt="Luck's Black Ink Tattoos Logo">
+            <span>Luck's Black Ink Tattoos</span>
+        </a>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="artists.html">Artists</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- PAGE HEADER -->
+    <section class="page-header">
+        <h1>Services</h1>
+        <p>Custom tattoos, fine line, blackwork, traditional, cover-ups, and piercings — all in one studio.</p>
+    </section>
+
+    <!-- SERVICES CONTENT -->
+    <main class="services-content">
+
+        <h2>What We Offer</h2>
+        <p>
+            Luck's Black Ink Tattoos offers custom tattoos, fine line work, blackwork,
+            traditional flash, cover-ups, and piercings. Every project starts with a
+            free consultation and a custom quote based on size, detail, and placement.
+        </p>
+
+        <h3>Tattoo Services</h3>
+        <ul>
+            <li><strong>Custom Tattoo</strong> — Original design drawn for you, any size or style.</li>
+            <li><strong>Fine Line Tattoo</strong> — Delicate single-needle work and micro tattoos.</li>
+            <li><strong>Blackwork &amp; Sleeves</strong> — Bold blackout, geometric, and full-sleeve projects.</li>
+            <li><strong>Traditional / Flash</strong> — Classic bold outlines and select ready-to-go designs.</li>
+            <li><strong>Cover-Up</strong> — Design consultation required before booking.</li>
+            <li><strong>Touch-Up</strong> — Free within 6 months on work done in-studio.</li>
+        </ul>
+
+        <h3>Also Available</h3>
+        <ul>
+            <li>Piercings (ear, nose, and select body piercings)</li>
+            <li>Tattoo removal consultations (referral partner)</li>
+            <li>Gift certificates</li>
+            <li>Aftercare kits included with every tattoo</li>
+        </ul>
+
+        <h3>Good to Know</h3>
+        <ul>
+            <li>Pricing is quoted at your free consultation — no hidden fees.</li>
+            <li>A non-refundable deposit is required to lock in your appointment and comes off your final price.</li>
+            <li>Touch-ups are free within 6 months on work done in-studio.</li>
+            <li>Walk-ins welcome, but appointments are preferred and get priority.</li>
+        </ul>
+
+    </main>
+
+    <!-- CALL TO ACTION -->
+    <section class="services-cta">
+        <p style="color:#ccc; margin-bottom:20px;">Ready to book your tattoo?</p>
+        <a href="booking.html">Book an Appointment</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Luck's Black Ink Tattoos. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

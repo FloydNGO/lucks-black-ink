@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Us | Luck's Black Ink Tattoos</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0b0b0c;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            padding: 15px 5%;
+            background: #111;
+            border-bottom: 1px solid #333;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .logo img {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+        }
+
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            list-style: none;
+        }
+
+        nav a {
+            color: #eee;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #c1351f;
+        }
+
+        /* PAGE HEADER (inner pages) */
+        .page-header {
+            text-align: center;
+            padding: 60px 20px 40px;
+            background:
+                linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)),
+                #171717;
+        }
+
+        .page-header h1 {
+            font-size: clamp(36px, 6vw, 56px);
+            color: #c1351f;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .page-header p {
+            max-width: 650px;
+            margin: 0 auto;
+            color: #ccc;
+            font-size: 18px;
+        }
+
+        /* ABOUT CONTENT */
+        .about-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px 60px;
+        }
+
+        .about-content h2 {
+            color: #c1351f;
+            font-size: 28px;
+            margin: 30px 0 15px;
+            text-transform: uppercase;
+        }
+
+        .about-content h3 {
+            color: #e2523a;
+            font-size: 20px;
+            margin: 25px 0 10px;
+        }
+
+        .about-content p,
+        .about-content li {
+            color: #ccc;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        .about-content ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .about-content li {
+            padding-left: 20px;
+            position: relative;
+            margin-bottom: 8px;
+        }
+
+        .about-content li::before {
+            content: "•";
+            color: #c1351f;
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        .about-content strong {
+            color: #fff;
+        }
+
+        /* CALL TO ACTION */
+        .about-cta {
+            text-align: center;
+            padding: 40px 20px 60px;
+        }
+
+        .about-cta a {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #c1351f;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .about-cta a:hover {
+            background: #e2523a;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #000;
+            color: #999;
+            border-top: 1px solid #333;
+        }
+
+        @media (max-width: 850px) {
+            header {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            nav ul {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <a href="index.html" class="logo">
+            <img src="images/logo.jpg" alt="Luck's Black Ink Tattoos Logo">
+            <span>Luck's Black Ink Tattoos</span>
+        </a>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="artists.html">Artists</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- PAGE HEADER -->
+    <section class="page-header">
+        <h1>About Us</h1>
+        <p>Licensed, health-code compliant, and built for people who care about their ink.</p>
+    </section>
+
+    <!-- ABOUT CONTENT -->
+    <main class="about-content">
+
+        <h2>Our Story</h2>
+
+        <p>
+            Luck's Black Ink Tattoos is a licensed, health-code compliant tattoo studio
+            built for people who care about their ink. Every piece is drawn for the
+            person wearing it — no copy-and-paste flash, no rushing the process.
+        </p>
+
+        <p>
+            We use single-use needles, sterile barriers, and premium vegan-friendly
+            inks. Whether it's your first tattoo or your fiftieth, you'll get honest
+            advice, clear pricing, and a clean, comfortable space.
+        </p>
+
+        <p>
+            <strong>Portfolio size:</strong> 1,200+ healed tattoos completed by our team,
+            with 3 resident artists and 6+ specialty styles.
+        </p>
+
+        <h3>Portfolio Size &amp; Studio Stats</h3>
+        <ul>
+            <li><strong>Portfolio size:</strong> 1,200+ completed tattoos</li>
+            <li><strong>Resident artists:</strong> 3</li>
+            <li><strong>Weekly appointments:</strong> 25–35</li>
+            <li><strong>Styles offered:</strong> 6+ (blackwork, fine line, traditional, geometric, cover-ups, micro)</li>
+            <li><strong>Years in business:</strong> 12+</li>
+        </ul>
+
+        <h3>Why Choose Us</h3>
+        <ul>
+            <li>Fully licensed and health-inspected studio</li>
+            <li>Custom designs drawn for each client</li>
+            <li>Free consultation and design revision</li>
+            <li>Walk-ins welcome, appointments preferred</li>
+            <li>Aftercare kit and follow-up included</li>
+        </ul>
+
+    </main>
+
+    <!-- CALL TO ACTION -->
+    <section class="about-cta">
+        <p style="color:#ccc; margin-bottom:20px;">Ready to get started?</p>
+        <a href="booking.html">Book an Appointment</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Luck's Black Ink Tattoos. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
